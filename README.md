@@ -19,7 +19,7 @@ servers respond. [Pinned GameSpy client](https://github.com/CommonLoon102/NetBlo
    Use the publishing repository's owner in the URL if you run the workflow on
    a fork. Run NetBlood's **Publish website** workflow to embed the URL in Pages.
 
-The workflow is scheduled every five minutes and refreshes the list once per
+The workflow is scheduled every ten minutes and refreshes the list once per
 run. GitHub can delay scheduled jobs, and the raw GitHub URL
 can cache responses for up to five minutes. [GitHub schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
