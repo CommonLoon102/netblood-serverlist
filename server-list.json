@@ -3,25 +3,13 @@
     {
       "address": "89.134.6.249",
       "game": "blood",
-      "map": "e1m1",
-      "maxPlayers": 2,
+      "map": "biodanzR.map",
+      "maxPlayers": 16,
       "mode": "Bloodbath",
-      "name": "89.134.6.249:50911",
+      "name": "Blood 1.21",
       "passworded": false,
-      "players": 2,
-      "port": 50911,
-      "transport": "direct"
-    },
-    {
-      "address": "89.134.6.249",
-      "game": "duke",
-      "map": "E1L1.map",
-      "maxPlayers": 2,
-      "mode": "Co-op",
-      "name": "89.134.6.249:50810",
-      "passworded": false,
-      "players": 1,
-      "port": 50810,
+      "players": 0,
+      "port": 50915,
       "transport": "direct"
     }
   ]
