@@ -3,49 +3,49 @@
     {
       "address": "89.134.6.249",
       "game": "blood",
-      "map": "BBevol1.map",
-      "maxPlayers": 16,
-      "mode": "Bloodbath",
-      "name": "Blood 1.21",
-      "passworded": false,
-      "players": 0,
-      "port": 50809,
-      "transport": "direct"
-    },
-    {
-      "address": "89.134.6.249",
-      "game": "blood",
-      "map": "BBevol1.map",
+      "map": "biodanzR.map",
       "maxPlayers": 16,
       "mode": "Bloodbath",
       "name": "Blood 1.21 with bots",
       "passworded": false,
       "players": 0,
-      "port": 50836,
+      "port": 50806,
+      "transport": "direct"
+    },
+    {
+      "address": "89.134.6.249",
+      "game": "blood",
+      "map": "biodanzR.map",
+      "maxPlayers": 16,
+      "mode": "Bloodbath",
+      "name": "Blood 1.21",
+      "passworded": false,
+      "players": 0,
+      "port": 50903,
       "transport": "direct"
     },
     {
       "address": "89.134.6.249",
       "game": "duke",
-      "map": "DANZIG06.MAP",
+      "map": "iod2.map",
       "maxPlayers": 16,
       "mode": "Deathmatch",
       "name": "1.5 Atomic with bots",
       "passworded": false,
       "players": 0,
-      "port": 50812,
+      "port": 50882,
       "transport": "direct"
     },
     {
       "address": "89.134.6.249",
       "game": "duke",
-      "map": "DANZIG06.MAP",
+      "map": "iod2.map",
       "maxPlayers": 16,
       "mode": "Deathmatch",
       "name": "1.5 Atomic",
       "passworded": false,
       "players": 0,
-      "port": 50941,
+      "port": 50895,
       "transport": "direct"
     }
   ]
