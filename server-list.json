@@ -3,7 +3,7 @@
     {
       "address": "89.134.6.249",
       "game": "blood",
-      "map": "biodanzR.map",
+      "map": "BBevol1.map",
       "maxPlayers": 16,
       "mode": "Bloodbath",
       "name": "Blood 1.21 with bots",
@@ -15,7 +15,7 @@
     {
       "address": "89.134.6.249",
       "game": "blood",
-      "map": "biodanzR.map",
+      "map": "BLOODRUN.MAP",
       "maxPlayers": 16,
       "mode": "Bloodbath",
       "name": "Blood 1.21",
@@ -27,7 +27,7 @@
     {
       "address": "89.134.6.249",
       "game": "duke",
-      "map": "DWANGO.MAP",
+      "map": "iod2.map",
       "maxPlayers": 16,
       "mode": "Deathmatch",
       "name": "1.5 Atomic with bots",
@@ -39,7 +39,7 @@
     {
       "address": "89.134.6.249",
       "game": "duke",
-      "map": "DWANGO.MAP",
+      "map": "iod2.map",
       "maxPlayers": 16,
       "mode": "Deathmatch",
       "name": "1.5 Atomic",
